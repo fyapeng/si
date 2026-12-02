@@ -41,19 +41,19 @@ const META: Array<{ slug: string; title: string; date: string; summary: string }
     "slug": "2026-11-29-health-economics-thirty-years",
     "title": "如此健康三十年：健康经济学的发展",
     "date": "2026-11-29",
-    "summary": "以三十余年学科史为纵轴，串联 Arrow、Grossman、可信度革命、市场设计、中国医改以及医疗 AI 与 GLP-1 等前沿议题。"
+    "summary": "如此健康三十年：健康经济学的发展"
   },
   {
     "slug": "2026-02-08-how-to-read-a-book-list",
     "title": "如何阅读一本书：值得投入时间精读的经典书单",
     "date": "2026-02-08",
-    "summary": "结合《如何阅读一本书》的四重阅读层次，整理一份跨越社科与人文、值得整块时间精读的经典书单。"
+    "summary": "如何阅读一本书：值得投入时间精读的经典书单"
   },
   {
     "slug": "2025-03-15-determinants-of-mortality",
     "title": "死亡率的决定因素（JEP 综述）",
     "date": "2025-03-15",
-    "summary": "精读 JEP 死亡率决定因素综述：跨百年与跨国视角下，收入、公共卫生、医疗技术与行为习惯如何共同改写寿命。"
+    "summary": "死亡率的决定因素（JEP 综述）"
   }
 ];
 
