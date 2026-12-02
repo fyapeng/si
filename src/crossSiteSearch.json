@@ -1,0 +1,389 @@
+[
+  {
+    "slug": "2026-12-01-assa-2027-healthecon-56-papers",
+    "title": "ASSA 2027 健康经济学核心论文导览（56 篇）",
+    "date": "2026-12-01",
+    "summary": "梳理 ASSA 2027 会议日程中七大主题、56 篇核心健康经济学论文，涵盖医疗 AI、老龄照护、医保支付与医生行为。",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2026-12-01-assa-2027-healthecon-56-papers"
+  },
+  {
+    "slug": "2026-11-29-health-economics-thirty-years",
+    "title": "如此健康三十年：健康经济学的发展",
+    "date": "2026-11-29",
+    "summary": "因为我们不知道死亡何时到达， 所以会把生命当作一座永不干枯的井。 然而，所有事物都只出现一定的次数， 并且很少，真的。 在社会科学的分析传统中，一般经济学长期以竞争市场作为理论基准。当商品品质可识别、价格信号充分反映边际成本、交易双方具备相...",
+    "siteKey": "lao",
+    "siteTitle": "申椿 · 衰老",
+    "url": "https://lao.sencium.org/article/2026-11-29-health-economics-thirty-years"
+  },
+  {
+    "slug": "2026-08-24-measurement-identification-inference",
+    "title": "计量经济学：测度、识别、估计、推断——从 Science 观鸟文章想到的",
+    "date": "2026-08-24",
+    "summary": "2026 年 8 月，Zhang 等人在 Science 发表 China's Solar Expansion Policy Reduces Bird Diversity。论文使用 2014—2023 年中国县级面板数据，根据省、市、县三级...",
+    "siteKey": "methods",
+    "siteTitle": "申椿 · 实证研究方法",
+    "url": "https://methods.sencium.org/article/2026-08-24-measurement-identification-inference"
+  },
+  {
+    "slug": "2026-07-31-nber-ai-measurement-inference",
+    "title": "AI 时代的经济学研究：测量、估计与推断",
+    "date": "2026-07-31",
+    "summary": "资料说明。 本文依据 Melissa Dell 与 Ashesh Rambachan 在 2026 年 NBER Methods Lecture 中公开的课程材料整理。还参考了 Dell（2025）关于深度学习与经济学非结构化数据处理的综述...",
+    "siteKey": "methods",
+    "siteTitle": "申椿 · 实证研究方法",
+    "url": "https://methods.sencium.org/article/2026-07-31-nber-ai-measurement-inference"
+  },
+  {
+    "slug": "2026-07-30-nber-si-health-economics",
+    "title": "2026 NBER Summer Institute 健康经济学专题综述",
+    "date": "2026-07-30",
+    "summary": "2026 年 NBER Summer Institute 的“健康经济学”（Economics of Health）专题于 7 月 29—30 日举行，两天各安排九篇论文，共十八篇。 本文依据两场 NBER 官方 YouTube 回放的自动...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2026-07-30-nber-si-health-economics"
+  },
+  {
+    "slug": "2026-07-25-nber-si-industrial-organization",
+    "title": "2026 NBER Summer Institute 产业组织专题综述",
+    "date": "2026-07-25",
+    "summary": "2026 年 NBER Summer Institute 的产业组织（Industrial Organization）专题于 7 月 23—24 日举行，共安排 11 篇论文。7 月 23 日为六篇产业组织专场报告；7 月 24 日上午安排...",
+    "siteKey": "methods",
+    "siteTitle": "申椿 · 实证研究方法",
+    "url": "https://methods.sencium.org/article/2026-07-25-nber-si-industrial-organization"
+  },
+  {
+    "slug": "2026-07-24-nber-si-digital-ai",
+    "title": "2026 NBER Summer Institute 数字经济与 AI 专题综述",
+    "date": "2026-07-24",
+    "summary": "2026 年 7 月 22—24 日，NBER Summer Institute 的“数字经济学与人工智能”（Digital Economics and Artificial Intelligence）专题会议在马萨诸塞州剑桥举行。7 月 ...",
+    "siteKey": "methods",
+    "siteTitle": "申椿 · 实证研究方法",
+    "url": "https://methods.sencium.org/article/2026-07-24-nber-si-digital-ai"
+  },
+  {
+    "slug": "2026-07-10-heterogeneous-did-modern-view",
+    "title": "理解异质性 DID：现代观点",
+    "date": "2026-07-10",
+    "summary": "现代 DID 的任务，是先说明要估计什么，再说明哪些比较能够识别它，最后选择实现该参数的估计和推断方法。 为什么现代 DID 必须从估计对象开始 双重差分最熟悉的表达是 Y_{it}=\\alpha_{i}+\\lambda_{t}+\\beta...",
+    "siteKey": "methods",
+    "siteTitle": "申椿 · 实证研究方法",
+    "url": "https://methods.sencium.org/article/2026-07-10-heterogeneous-did-modern-view"
+  },
+  {
+    "slug": "2026-06-16-chan-optimal-medical-liability-for-ai",
+    "title": "AI 的最优医疗责任（Chan, 2026）",
+    "date": "2026-06-16",
+    "summary": "分析医疗 AI 进入临床决策后，侵权责任如何在医生、医院与算法开发者之间配置以平衡激励与患者安全。",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2026-06-16-chan-optimal-medical-liability-for-ai"
+  },
+  {
+    "slug": "2026-05-24-discrete-choice-robust-search",
+    "title": "不完全信息下的消费者搜索与偏好识别",
+    "date": "2026-05-24",
+    "summary": "/article-assets/wx-ab20dd1c7dc0.jpg 封图：2026世界新闻摄影大赛（“荷赛”）获奖作品《Extramuros》，摄影师 William Keo。法国 banlieues，也就是大城市边缘的移民，他们面对失...",
+    "siteKey": "methods",
+    "siteTitle": "申椿 · 实证研究方法",
+    "url": "https://methods.sencium.org/article/2026-05-24-discrete-choice-robust-search"
+  },
+  {
+    "slug": "2026-05-13-ai-in-healthcare-nber",
+    "title": "医疗健康领域的 AI 应用",
+    "date": "2026-05-13",
+    "summary": "2026 年春季 NBER 会议 人工智能在医疗健康领域的应用 Applications of Artificial Intelligence in Healthcare 日期： 2026 年 5 月 7-8 日 地点： Royal Son...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2026-05-13-ai-in-healthcare-nber"
+  },
+  {
+    "slug": "2026-05-13-huitfeldt-dynamic-reassignment",
+    "title": "动态再分配机制设计：全科医生分配的经验证据（Huitfeldt 等）",
+    "date": "2026-05-13",
+    "summary": "精读 AER 最新市场设计研究：如何在单方付费医疗排队与全科医生动态重分配中兼顾效率与公平。",
+    "siteKey": "methods",
+    "siteTitle": "申椿 · 实证研究方法",
+    "url": "https://methods.sencium.org/article/2026-05-13-huitfeldt-dynamic-reassignment"
+  },
+  {
+    "slug": "2026-05-12-physicians-as-persuaders",
+    "title": "当医生成为“说服者”：医保、激励与过度治疗",
+    "date": "2026-05-12",
+    "summary": "封面：Edwina Pickles, _The Sydney Morning Herald_, “Bondi Beach Terror Attack,” Sydney, Australia, 14 December 2025. 2026 W...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2026-05-12-physicians-as-persuaders"
+  },
+  {
+    "slug": "2026-04-06-moral-vs-behavioral-hazard",
+    "title": "道德风险，还是行为风险？",
+    "date": "2026-04-06",
+    "summary": "/article-assets/wx-0f43662f6463.png \"null\" 标准道德风险模型的一个基本含义是：由于共付额（copay）低于成本，人们会过度使用低价值的医疗服务。在这些模型中，仅凭需求曲线就可以做出福利判断——大量实...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2026-04-06-moral-vs-behavioral-hazard"
+  },
+  {
+    "slug": "2026-04-04-ed-physicians-vs-np",
+    "title": "急诊科医生和执业护士的生产率差异",
+    "date": "2026-04-04",
+    "summary": "/article-assets/wx-b2860a1dd9c6.png \"null\" The Productivity of Professions: Evidence from the Emergency Department David...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2026-04-04-ed-physicians-vs-np"
+  },
+  {
+    "slug": "2026-03-28-luxun-after-nora-leaves",
+    "title": "鲁迅：娜拉走后怎样",
+    "date": "2026-03-28",
+    "summary": "/article-assets/wx-99ffe58ab026.png 娜拉走后怎样 鲁迅 · 一九二三年十二月二十六日 《娜（nuó）拉走后怎样》是鲁迅先生于一九二三年十二月二十六日在北京女子高等师范学校文艺会上的一篇演讲稿。后来收入他的...",
+    "siteKey": "sheng",
+    "siteTitle": "申椿 · 生活",
+    "url": "https://sheng.sencium.org/article/2026-03-28-luxun-after-nora-leaves"
+  },
+  {
+    "slug": "2026-03-22-understanding-physician-decisions",
+    "title": "理解医生的临床决策差异",
+    "date": "2026-03-22",
+    "summary": "/article-assets/wx-99ffe58ab026.png 大量研究使用复杂的数学公式来解释最佳的医疗决策，但即使是这些公式的倡导者也承认公式无法反映实际的诊疗状况，或者不太可能在实践中应用这些公式。 临床医学专家一般会在接诊的...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2026-03-22-understanding-physician-decisions"
+  },
+  {
+    "slug": "2026-02-08-how-to-read-a-book-list",
+    "title": "如何阅读一本书：值得投入时间精读的经典书单",
+    "date": "2026-02-08",
+    "summary": "/article-assets/wx-3080661018bf.png \"null\" 正如《如何阅读一本书》的作者莫提默·J.艾德勒（Mortimer J. Adler）所说，这份书单上的作品都值得你投入时间认真阅读。这些书或许不全是传统意...",
+    "siteKey": "lao",
+    "siteTitle": "申椿 · 衰老",
+    "url": "https://lao.sencium.org/article/2026-02-08-how-to-read-a-book-list"
+  },
+  {
+    "slug": "2026-01-27-how-doctors-think",
+    "title": "《医生是如何思考的》（How Doctors Think）导读",
+    "date": "2026-01-27",
+    "summary": "/article-assets/wx-a1f547f3e92c.png \"null\" 最近花时间看了一本很早之前老师就推荐的书 How Doctors Think ，但只看了一半还没有看完，中文译本的名字叫《医生最想让你读的书》，感觉是想让...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2026-01-27-how-doctors-think"
+  },
+  {
+    "slug": "2026-01-11-assa-2026-healthecon",
+    "title": "2026 ASSA 健康经济学论文简介",
+    "date": "2026-01-11",
+    "summary": "/article-assets/wx-9083029bee66.png \"null\" 美国经济学会年会（ASSA Annual Meeting）是全球规模最大、影响力最强的经济学学术会议之一。以下展示2026年ASSA中健康经济学相关论文。...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2026-01-11-assa-2026-healthecon"
+  },
+  {
+    "slug": "2025-12-25-group-coefficient-test-did-hdfe",
+    "title": "组间系数差异检验需谨慎——兼论渐进 DID 偏误与高效 HDFE 估计",
+    "date": "2025-12-25",
+    "summary": "/article-assets/wx-7fa3daa448ba.png \"null\" 封图‖索尼世界摄影大赛获奖作品 内容提要 在做异质性检验时，只考虑核心解释变量与组别 Group 交互往往是不够的，可能得到有偏的结果，因为这假设了其他变...",
+    "siteKey": "methods",
+    "siteTitle": "申椿 · 实证研究方法",
+    "url": "https://methods.sencium.org/article/2025-12-25-group-coefficient-test-did-hdfe"
+  },
+  {
+    "slug": "2025-11-05-china-urban-healthcare-evolution",
+    "title": "中国城市医疗卫生体制的演变逻辑",
+    "date": "2025-11-05",
+    "summary": "/article-assets/wx-99ffe58ab026.png 中国城市医疗卫生体制的演变逻辑 摘要： 通过建立一个综合性理论框架, 阐释中国城市医疗卫生体制的演变逻辑发现, 新中国成立后形成的城市医疗卫生计划体制与当时的外部环境相...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2025-11-05-china-urban-healthcare-evolution"
+  },
+  {
+    "slug": "2025-11-03-drug-pricing-explained",
+    "title": "当我们谈论药价时，我们究竟在谈论什么？",
+    "date": "2025-11-03",
+    "summary": "/article-assets/wx-99ffe58ab026.png 管制的内生性及其后果 以医药价格管制为例 内容提要 立足于中国医药价格管制的经验事实,本文证实了如下经济学命题： 管制具有内生性,一旦被引入,管制便会呈现自我强化的趋势...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2025-11-03-drug-pricing-explained"
+  },
+  {
+    "slug": "2025-10-11-arrow-1963-uncertainty-welfare",
+    "title": "Arrow (1963)：医疗服务的不确定性和福利经济学",
+    "date": "2025-10-11",
+    "summary": "/article-assets/wx-eea8c81b7ac8.png \"null\" 在_Kenneth J. Arrow_这篇论文发表之前，经济学界对医疗服务的分析，很大程度上是套用研究普通商品的框架。然而，这种分析方式常常无法解释医疗行...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2025-10-11-arrow-1963-uncertainty-welfare"
+  },
+  {
+    "slug": "2025-07-11-top5-healthecon-2020-2024",
+    "title": "五大刊 2020–2024 年医药健康经济学论文盘点",
+    "date": "2025-07-11",
+    "summary": "/article-assets/wx-21dc313c677f.png ◉▦◆ 封面︱中国摄影网作品《乌克兰喀尔巴阡山脉的高地居民》 ©Michael Dorohovich（乌克兰） 最近统计了一下经济学Top5期刊2020-2024年发表...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2025-07-11-top5-healthecon-2020-2024"
+  },
+  {
+    "slug": "2025-04-19-llm-agents-economics-research",
+    "title": "利用大模型智能体自主完成经济学研究",
+    "date": "2025-04-19",
+    "summary": "/article-assets/wx-21dc313c677f.png ◉▦◆ 封图︱DailyBing 原文信息：Dawid H, Harting P, Wang H, et al. Agentic Workflows for Econo...",
+    "siteKey": "methods",
+    "siteTitle": "申椿 · 实证研究方法",
+    "url": "https://methods.sencium.org/article/2025-04-19-llm-agents-economics-research"
+  },
+  {
+    "slug": "2025-04-05-grossman-health-capital",
+    "title": "Grossman 健康需求人力资本模型及其后续演进",
+    "date": "2025-04-05",
+    "summary": "/article-assets/wx-21dc313c677f.png ◉▦◆ 文章概览 Grossman 1972 开发的健康需求人力资本模型（Michael Grossman model, MGM）为理解健康结果的决定因素提供了全新的理...",
+    "siteKey": "sheng",
+    "siteTitle": "申椿 · 生活",
+    "url": "https://sheng.sencium.org/article/2025-04-05-grossman-health-capital"
+  },
+  {
+    "slug": "2025-03-15-determinants-of-mortality",
+    "title": "死亡率的决定因素（JEP 综述）",
+    "date": "2025-03-15",
+    "summary": "/article-assets/wx-21dc313c677f.png ◉▦◆ 来源︱JEP 原文信息：David Cutler, Angus Deaton and Adriana Lleras-Muney, “The Determinan...",
+    "siteKey": "si",
+    "siteTitle": "申椿 · 死亡",
+    "url": "https://si.sencium.org/article/2025-03-15-determinants-of-mortality"
+  },
+  {
+    "slug": "2025-02-05-beyond-the-ivory-tower",
+    "title": "不做书斋里的酸秀才",
+    "date": "2025-02-05",
+    "summary": "/article-assets/wx-21dc313c677f.png ▼◆■ 以下内容生成自 Deepseek /article-assets/wx-bab0c616fe63.jpg 我问DeepSeek: 我是一个刚刚入学的博士生，但对...",
+    "siteKey": "sheng",
+    "siteTitle": "申椿 · 生活",
+    "url": "https://sheng.sencium.org/article/2025-02-05-beyond-the-ivory-tower"
+  },
+  {
+    "slug": "2025-01-18-jep-classroom-healthecon",
+    "title": "JEP 课堂：健康经济学经典文献推荐",
+    "date": "2025-01-18",
+    "summary": "/article-assets/wx-21dc313c677f.png ▼◆■ 编辑︱YAPO 封图︱JEP官网 2010至2017年 - • Symposium: Health Insurance and Choice Fall 2017...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2025-01-18-jep-classroom-healthecon"
+  },
+  {
+    "slug": "2025-01-02-statanow-hdfe-vs-reghdfejl",
+    "title": "高维固定效应实测：StataNow、reghdfe 与 reghdfejl 对比",
+    "date": "2025-01-02",
+    "summary": "可以吸收高维固定效应的areg、xtreg能与reghdfe、reghdfejl匹敌吗？ ▌本文来源：芾椿YA微信公众号（ID：feichunya） 编辑/ YAPO 技术支持/ StataNow 封面/微信AI配图 排版/ MpMd编辑器...",
+    "siteKey": "methods",
+    "siteTitle": "申椿 · 实证研究方法",
+    "url": "https://methods.sencium.org/article/2025-01-02-statanow-hdfe-vs-reghdfejl"
+  },
+  {
+    "slug": "2024-10-01-medical-bill-audits",
+    "title": "医疗账单审计能否减少医疗支出浪费？",
+    "date": "2024-10-01",
+    "summary": "封图丨DailyBing 原文信息： Shi Maggie, 2024, “Monitoring for Waste: Evidence from Medicare Audits”, The Quarterly Journal of Eco...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2024-10-01-medical-bill-audits"
+  },
+  {
+    "slug": "2024-08-10-moore-bunching-frictions",
+    "title": "Bunching 识别中的摩擦过滤（Moore）",
+    "date": "2024-08-10",
+    "summary": "封图丨DailyBing 部分翻译丨Kimi 利用CDF估计带摩擦的群聚量 原文信息：_ Evaluating Tax Reforms without Elasticities: What Bunching Can Identify？ _ ...",
+    "siteKey": "methods",
+    "siteTitle": "申椿 · 实证研究方法",
+    "url": "https://methods.sencium.org/article/2024-08-10-moore-bunching-frictions"
+  },
+  {
+    "slug": "2024-08-09-physician-decision-survey",
+    "title": "医生决策行为研究综述",
+    "date": "2024-08-09",
+    "summary": "封图丨DailyBing.com 原文信息： First Do No Harm? Doctor Decision Making and Patient Outcomes . Janet Currie, W. Bentley MacLeod,...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2024-08-09-physician-decision-survey"
+  },
+  {
+    "slug": "2024-07-22-three-bunching-papers",
+    "title": "三篇涉及 Bunching 的核心文献串讲",
+    "date": "2024-07-22",
+    "summary": "最近的几篇关于Bunching的文章，翻译：Zotero插件 1. _ Diffuse Bunching with Frictions: Theory and Estimation _ Santosh Anagol, Allan David...",
+    "siteKey": "methods",
+    "siteTitle": "申椿 · 实证研究方法",
+    "url": "https://methods.sencium.org/article/2024-07-22-three-bunching-papers"
+  },
+  {
+    "slug": "2024-04-14-health-insurance-moral-hazard",
+    "title": "医疗保险与道德风险：两篇核心文献",
+    "date": "2024-04-14",
+    "summary": "1.降低自付费用与前瞻性医疗道德风险 原文信息：Naimi Johansson, Sonja C. de New, Johannes S. Kunz, Dennis Petrie, Mikael Svensson, 2023, “Reduc...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2024-04-14-health-insurance-moral-hazard"
+  },
+  {
+    "slug": "2024-02-07-bunching-reimbursement-cap",
+    "title": "报销限额下的群聚行为（Bunching）",
+    "date": "2024-02-07",
+    "summary": "原文信息：Yi Lu, Julie Shi, Wanyu Yang. _Expenditure response to health insurance policies: Evidence from kinks in rural Chin...",
+    "siteKey": "bing",
+    "siteTitle": "申椿 · 病痛",
+    "url": "https://bing.sencium.org/article/2024-02-07-bunching-reimbursement-cap"
+  },
+  {
+    "slug": "2024-02-07-julia-reghdfejl",
+    "title": "Julia 高维面板回归工具：reghdfejl 实测",
+    "date": "2024-02-07",
+    "summary": "可以吸收高维固定效应的areg、xtreg能与reghdfe、reghdfejl匹敌吗？ ▌本文来源：芾椿YA微信公众号（ID：feichunya） 编辑/ YAPO 技术支持/ StataNow 封面/微信AI配图 排版/ MpMd编辑器...",
+    "siteKey": "methods",
+    "siteTitle": "申椿 · 实证研究方法",
+    "url": "https://methods.sencium.org/article/2024-02-07-julia-reghdfejl"
+  },
+  {
+    "slug": "2024-01-29-qje-ml-hypothesis-generation",
+    "title": "利用机器学习提出经济学研究假设（QJE）",
+    "date": "2024-01-29",
+    "summary": "A novel hypothesis is novel exactly because one person noticed it when many others did not. 原文信息：Jens Ludwig, Sendhil Mu...",
+    "siteKey": "methods",
+    "siteTitle": "申椿 · 实证研究方法",
+    "url": "https://methods.sencium.org/article/2024-01-29-qje-ml-hypothesis-generation"
+  },
+  {
+    "slug": "2024-01-04-nonlinear-triple-diff",
+    "title": "广义非线性三重差分方法",
+    "date": "2024-01-04",
+    "summary": "分享一篇SSRN工作论文 原文信息：Glynn, Adam and Ichino, Nahomi, Generalized Nonlinear Difference-in-Difference-in-Differences June 1, ...",
+    "siteKey": "methods",
+    "siteTitle": "申椿 · 实证研究方法",
+    "url": "https://methods.sencium.org/article/2024-01-04-nonlinear-triple-diff"
+  },
+  {
+    "slug": "2023-10-11-vscode-latex-setup",
+    "title": "在 VS Code 中配置 LaTeX 学术写作环境",
+    "date": "2023-10-11",
+    "summary": "VS Code中LaTeX的环境配置 /article-assets/wx-09d84c99ee24.jpg 最近突然想学LaTeX，但还是纠结选哪种编译器，虽说“差生文具多”，但有一个看起来专业的工具，还是能给自己一些学习的正反馈。就像学...",
+    "siteKey": "methods",
+    "siteTitle": "申椿 · 实证研究方法",
+    "url": "https://methods.sencium.org/article/2023-10-11-vscode-latex-setup"
+  },
+  {
+    "slug": "2023-08-21-film-notes-01",
+    "title": "观影随笔：《八角笼中》《热烈》《孤注一掷》《碟中谍 7》",
+    "date": "2023-08-21",
+    "summary": "以下言论如有不当，纯是作者愚蠢，无其他用意。 八角笼中&热烈 假如聚光灯下没有奇迹，我们何去何从？ 其实这两部电影也不是一块看的，甚至看这两部电影时有着完全不同的心情，但这两部电影情节太像了，甚至于电影结束后我想吐槽的点也都差不多，只是大鹏...",
+    "siteKey": "sheng",
+    "siteTitle": "申椿 · 生活",
+    "url": "https://sheng.sencium.org/article/2023-08-21-film-notes-01"
+  },
+  {
+    "slug": "2026-11-28-what-is-health-economics-intro",
+    "title": "如此健康三十年 · 序章：健康经济学研究些什么？",
+    "date": "",
+    "summary": "从阿罗与格罗斯曼的学科起点出发，解释为什么看病不能像买菜，以及健康经济学在真实诊室与制度中研究什么。",
+    "siteKey": "sheng",
+    "siteTitle": "申椿 · 生活",
+    "url": "https://sheng.sencium.org/article/2026-11-28-what-is-health-economics-intro"
+  }
+]

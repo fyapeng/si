@@ -7,13 +7,23 @@
 }
 .font-editorial { font-family: "Noto Serif SC", Georgia, serif; }
 .font-mono-tab { font-family: "JetBrains Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
-.prose-sencium h2 { font-family: "Noto Serif SC", serif; font-size: 1.55rem; font-weight: 700; margin: 2.2rem 0 0.9rem; line-height: 1.35; scroll-margin-top: 6rem; }
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-rise { animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.prose-sencium h2 { font-family: "Noto Serif SC", serif; font-size: 1.55rem; font-weight: 700; margin: 2.3rem 0 0.9rem; line-height: 1.35; scroll-margin-top: 6rem; }
 .prose-sencium h3 { font-family: "Noto Serif SC", serif; font-size: 1.2rem; font-weight: 700; margin: 1.7rem 0 0.7rem; scroll-margin-top: 6rem; }
 .prose-sencium p { line-height: 1.92; margin: 1.05rem 0; opacity: 0.92; }
-.prose-sencium blockquote { border-left: 3px solid #C96442; padding-left: 1rem; margin: 1.25rem 0; opacity: 0.85; font-style: normal; }
-.prose-sencium img { max-width: 100%; border-radius: 0.75rem; margin: 1.5rem auto; display: block; }
-.prose-sencium img[alt="公式"] { max-height: 4.4rem; margin: 1rem auto; border-radius: 0; filter: invert(0.92) hue-rotate(180deg); mix-blend-mode: screen; }
-.prose-sencium table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.9rem; }
-.prose-sencium th, .prose-sencium td { border-bottom: 1px solid rgba(128,128,128,0.22); padding: 0.55rem 0.75rem; text-align: left; }
-.prose-sencium pre { padding: 1rem; border-radius: 0.75rem; overflow-x: auto; background: rgba(128,128,128,0.12); font-size: 0.85rem; }
-.prose-sencium .katex-display { overflow-x: auto; padding: 0.5rem 0; }
+.prose-sencium a { color: #C96442; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; transition: opacity 0.15s ease; }
+.prose-sencium a:hover { opacity: 0.75; }
+.prose-sencium blockquote { border-left: 3px solid #C96442; padding: 0.35rem 0 0.35rem 1.1rem; margin: 1.35rem 0; opacity: 0.88; font-style: normal; background: rgba(255,255,255,0.025); border-radius: 0 0.5rem 0.5rem 0; }
+.prose-sencium img { max-width: 100%; border-radius: 0.75rem; margin: 1.6rem auto; display: block; cursor: zoom-in; transition: transform 0.22s ease, box-shadow 0.22s ease; }
+.prose-sencium img:hover { transform: scale(1.008); box-shadow: 0 12px 28px -12px rgba(0,0,0,0.22); }
+.prose-sencium img[alt="公式"] { max-height: 4.4rem; margin: 1rem auto; border-radius: 0; cursor: default; box-shadow: none; transform: none; filter: invert(0.92) hue-rotate(180deg); mix-blend-mode: screen; }
+.prose-sencium table { width: 100%; border-collapse: collapse; margin: 1.6rem 0; font-size: 0.9rem; }
+.prose-sencium th { border-bottom: 2px solid #C96442; padding: 0.6rem 0.75rem; text-align: left; font-weight: 600; }
+.prose-sencium td { border-bottom: 1px solid rgba(128,128,128,0.2); padding: 0.55rem 0.75rem; text-align: left; }
+.prose-sencium tr:hover td { background: rgba(255,255,255,0.025); }
+.prose-sencium pre { padding: 1.1rem 1.15rem; border-radius: 0.75rem; overflow-x: auto; background: rgba(255,255,255,0.06); font-size: 0.85rem; line-height: 1.65; }
+.prose-sencium .katex-display { overflow-x: auto; padding: 0.55rem 0; }

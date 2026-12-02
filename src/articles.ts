@@ -11,6 +11,8 @@ export interface ArticleMeta {
   summary: string;
   body: string;
   toc: TocItem[];
+  wordCount: number;
+  readingMinutes: number;
 }
 
 const rawModules = import.meta.glob('./content/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
@@ -34,6 +36,11 @@ function extractToc(md: string): TocItem[] {
     items.push({ id: slugifyHeading(text), level, text });
   }
   return items;
+}
+
+function countWords(md: string): number {
+  const clean = md.replace(/[#>*`$\[\]()!|_-]/g, ' ').replace(/\s+/g, '');
+  return clean.length;
 }
 
 const META: Array<{ slug: string; title: string; date: string; summary: string }> = [
@@ -60,5 +67,7 @@ const META: Array<{ slug: string; title: string; date: string; summary: string }
 export const ARTICLES: ArticleMeta[] = META.map((item) => {
   const key = `./content/${item.slug}.md`;
   const body = stripFrontmatter(rawModules[key] || '');
-  return { ...item, body, toc: extractToc(body) };
+  const wordCount = countWords(body);
+  const readingMinutes = Math.max(2, Math.round(wordCount / 420));
+  return { ...item, body, toc: extractToc(body), wordCount, readingMinutes };
 });
