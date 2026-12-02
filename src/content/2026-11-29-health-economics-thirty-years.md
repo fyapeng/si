@@ -4,7 +4,9 @@ date: "2026-11-29"
 target: "healthecon"
 themes: ["病痛", "衰老", "死亡"]
 source_url: "https://mp.weixin.qq.com/s/Ze-M54BWZQtFeYmhxmqQWA"
+summary: "以三十余年学科史为纵轴，串联 Arrow、Grossman、可信度革命、市场设计、中国医改以及医疗 AI 与 GLP-1 等前沿议题。"
 ---
+
 因为我们不知道死亡何时到达，  
 所以会把生命当作一座永不干枯的井。
 
