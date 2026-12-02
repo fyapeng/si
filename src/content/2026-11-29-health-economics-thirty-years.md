@@ -405,7 +405,3 @@ Fuchs 在书中引用了美国相邻两州——Nevada 州与 Utah 州的著名�
 纵浪大化中，不喜亦不惧。
 
 应尽便须尽，无复独多虑。
-
-  
-
-![](/article-assets/wx-3b7b98e67a4c.png)
