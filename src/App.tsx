@@ -6,6 +6,7 @@ import remarkGfm from 'remark-gfm';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 import { SenciumMark } from './components/SenciumMark';
+import { MagazineSection } from './components/MagazineSection';
 import { ARTICLES, slugifyHeading } from './articles';
 import CROSS_SITE_INDEX from './crossSiteSearch.json';
 
@@ -292,38 +293,22 @@ function HomeView() {
         </div>
       </section>
 
-      <section className="max-w-[1200px] mx-auto px-6 py-16">
-        <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-8">
-          <h2 className="font-editorial text-[24px] font-bold">全部文稿</h2>
-          <span className="font-mono-tab text-[12px] opacity-60">阅读全文、公式推导与目录导航</span>
-        </div>
+      <section className="max-w-[1200px] mx-auto px-6 py-16 space-y-12">
+        <MagazineSection />
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-          {ARTICLES.map((art, i) => (
-            <Link
-              key={art.slug}
-              to={`/article/${art.slug}`}
-              className="group block text-left rounded-2xl p-6 sm:p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-white/10 hover:border-white/30 animate-rise"
-              style={{ backgroundColor: '#131A22', animationDelay: `${Math.min(i * 0.04, 0.3)}s` }}
-            >
-              <div className="flex items-center justify-between text-[12px] mb-3">
-                <span className="font-mono-tab font-medium" style={{ color: '#C96442' }}>死亡</span>
-                <span className="font-mono-tab opacity-60 flex items-center gap-2">
-                  <span>约 {art.readingMinutes} 分钟</span>
-                  <span>·</span>
-                  <span>{art.date}</span>
-                </span>
-              </div>
-              <h3 className="font-editorial text-[20px] font-bold leading-snug mb-2.5 group-hover:opacity-85 transition-opacity">{art.title}</h3>
-              <p className="text-[13.5px] leading-[1.75]" style={{ color: '#9AA1AC' }}>
-                {art.summary}
-              </p>
-              <div className="mt-4 inline-flex items-center gap-1 text-[13px] font-medium" style={{ color: '#C96442' }}>
-                <BookOpen className="w-3.5 h-3.5" /> 阅读全文
-                <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </div>
-            </Link>
-          ))}
+        <div className="rounded-2xl bg-[#131A22] border border-white/10 p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div className="space-y-1">
+            <div className="font-mono-tab text-[12px] text-[#C96442] uppercase tracking-wider">Blog &amp; Archive</div>
+            <p className="text-[14.5px] text-[#9AA1AC]">过往微信公众号长文与随笔已统一归档至主站「博客 · 札记」频道。</p>
+          </div>
+          <a
+            href="https://sencium.org/notes"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#C96442] text-[#0B0F14] text-[13px] font-medium hover:opacity-90 shrink-0"
+          >
+            前往博客归档 <ArrowUpRight className="w-4 h-4" />
+          </a>
         </div>
       </section>
     </>
