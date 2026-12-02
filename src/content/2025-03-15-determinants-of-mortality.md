@@ -5,9 +5,7 @@ target: "sheng-lao-bing-si"
 themes: ["死亡"]
 source_url: "https://mp.weixin.qq.com/s/ef0s5e5nRQRR0iep6PD5ng"
 ---
-**![](/article-assets/wx-21dc313c677f.png)
-
-  ◉▦◆
+◉▦◆
 
 来源︱JEP
 
@@ -33,8 +31,6 @@ source_url: "https://mp.weixin.qq.com/s/ef0s5e5nRQRR0iep6PD5ng"
 除了大多数文献已经强调的公共卫生政策、医疗技术之外，作者还回顾了有关早期生活因素对健康的长期影响，比如出生体重、幼年时的经济状况、童年健康状况等因素，最近几年貌似关于这类的文章还蛮多的，尤其是研究中国 great famine 的长期影响，除对个人健康的影响，还有对官员、企业家等特定群体的影响，这一块文献推荐公众号`杨吉诃德`的整理，这里把大佬的文章贴出来[随意读&评| 拢一拢最近great famine的实证研究](https://mp.weixin.qq.com/s?__biz=MzU0NjkzMDU0Mw==&mid=2247485980&idx=1&sn=a76af99a33f761b1e6be6949e63de075&scene=21#wechat_redirect)。
 
 以下是文章原文内容。
-
-![](/article-assets/wx-f123f3b98b57.png)
 
 # The Determinants of Mortality  
 死亡率的决定因素

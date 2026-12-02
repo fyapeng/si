@@ -35,7 +35,7 @@ source_url: "https://mp.weixin.qq.com/s/Ze-M54BWZQtFeYmhxmqQWA"
 
 ![](/article-assets/wx-48b6050fe25e.gif)
 
-图示：健康经济学研究观察（[healthecon.sencium.org](https://healthecon.sencium.org/)）五大刊与 NBER 历年发表份额交互趋势、方法构成与研究主题检索演示。
+图示：健康经济学研究观察（healthecon.sencium.org）五大刊与 NBER 历年发表份额交互趋势、方法构成与研究主题检索演示。
 
 ## 健康经济学的核心概念
 
