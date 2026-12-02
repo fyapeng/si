@@ -276,7 +276,7 @@ function HomeView() {
                 <span className="w-6 h-[1.5px] inline-block" style={{ backgroundColor: '#C96442' }} />
                 MORTALITY & FINITUDE · 纵浪大化
               </div>
-              <h1 className="font-editorial text-[36px] sm:text-[50px] font-bold leading-[1.18] tracking-[-0.02em]">
+              <h1 className="font-editorial text-[28px] sm:text-[36px] font-bold leading-[1.28] tracking-[-0.02em] [text-wrap:balance]">
                 纵浪大化，无复独多虑
               </h1>
               <p className="text-[16px] leading-[1.82]" style={{ color: '#9AA1AC' }}>
@@ -294,7 +294,7 @@ function HomeView() {
 
       <section className="max-w-[1200px] mx-auto px-6 py-16">
         <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-8">
-          <h2 className="font-editorial text-[26px] font-bold">全部文稿（{ARTICLES.length} 篇）</h2>
+          <h2 className="font-editorial text-[24px] font-bold">全部文稿</h2>
           <span className="font-mono-tab text-[12px] opacity-60">阅读全文、公式推导与目录导航</span>
         </div>
 
@@ -466,7 +466,7 @@ function ArticleView() {
                   <Clock className="w-3.5 h-3.5" /> 约 {article.readingMinutes} 分钟（{article.wordCount.toLocaleString()} 字）
                 </span>
               </div>
-              <h1 className="font-editorial text-[30px] sm:text-[40px] font-bold leading-[1.24] tracking-[-0.015em]">
+              <h1 className="font-editorial text-[26px] sm:text-[34px] font-bold leading-[1.3] tracking-[-0.015em] [text-wrap:balance]">
                 {article.title}
               </h1>
               <p className="text-[15.5px] leading-[1.8]" style={{ color: '#9AA1AC' }}>
