@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import "katex/dist/katex.min.css";
 
 @layer base {
   html { scroll-behavior: smooth; font-family: "Noto Sans SC", -apple-system, sans-serif; }
